@@ -6,7 +6,7 @@ accendi o spegni AC e DC. Anche dal telefono, se è collegato al Wi-Fi di casa.
 
 È un programma gratuito, nato come costola di [atondo](https://atondo.app), e fatto la sera
 dopo cena per dare una mano: non è un prodotto ufficiale e non ha a che fare con Bluetti.
-Nessun dato esce dal tuo computer.
+Nessun dato esce dal tuo computer. È gratuito e **senza garanzia**: lo usi a tuo rischio.
 
 ## Cosa serve
 
