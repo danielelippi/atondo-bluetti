@@ -42,6 +42,24 @@ Quelli riconosciuti dalla libreria [bluetti-bt-lib](https://github.com/Patrick76
 (AC2A, AC50B, AC60, AC70, AC180, AC200, AC300, AC500, EB3A, EL10, Elite 30 e 100 V2, EP500,
 EP600, EP760, EP800, PR30 e PR100 V2…), la AP300 e la presa S1.
 
+Sulla scheda, **tutti i valori** apre l'elenco completo di quello che la power station
+comunica via Bluetooth (con i nomi originali), per chi cerca un dato in più.
+
+Se nessuna Bluetti compare, guarda in alto a destra: **"Bluetooth: N dispositivi nell'aria"**.
+Se è zero, il Bluetooth del computer non funziona (o è spento); se sono tanti ma la Bluetti non
+c'è, è spenta, lontana o collegata a un altro (l'app sul telefono, o un altro programma).
+
 Se il tuo modello compare come **"non ancora riconosciuto"**, o i valori non tornano, premi
 **Copia dati per lo sviluppatore** (o **copia dati** sulla scheda) e incolla il testo nel
 messaggio: serve per aggiungerlo.
+
+## Licenze
+
+atondo-bluetti è gratuito. Dentro l'exe ci sono queste librerie, ognuna con la sua licenza:
+[bluetti-bt-lib](https://github.com/Patrick762/bluetti-bt-lib) (MIT, © Patrick762),
+[bleak](https://github.com/hbldh/bleak) (MIT),
+[bleak-retry-connector](https://github.com/Bluetooth-Devices/bleak-retry-connector) (MIT),
+[cryptography](https://github.com/pyca/cryptography) (Apache 2.0 / BSD),
+[pyasn1](https://github.com/pyasn1/pyasn1) (BSD), [crcmod](https://pypi.org/project/crcmod/) (MIT),
+[simpleeval](https://github.com/danthedeckie/simpleeval) (MIT), Python (PSF) e
+[PyInstaller](https://pyinstaller.org) (GPL con eccezione per i programmi costruiti).
