@@ -1,65 +1,72 @@
 # atondo-bluetti
 
-Le tue power station **Bluetti** sul computer di casa, **via Bluetooth, senza il cloud Bluetti**.
-Quando i server Bluetti si bloccano, qui vedi lo stesso la carica, il solare e le uscite, e
-accendi o spegni AC e DC. Anche dal telefono, se è collegato al Wi-Fi di casa.
+**English** · [Italiano](README.it.md)
 
-È un programma gratuito, nato come costola di [atondo](https://atondo.app), e fatto la sera
-dopo cena per dare una mano: non è un prodotto ufficiale e non ha a che fare con Bluetti.
-Nessun dato esce dal tuo computer. È gratuito e **senza garanzia**: lo usi a tuo rischio.
+Your **Bluetti** power stations on your home computer, **over Bluetooth, without the Bluetti
+cloud**. When the Bluetti servers are down you still see the charge, solar input and outputs,
+and you can switch AC and DC on and off. From your phone too, when it's on your home Wi-Fi.
 
-## Cosa serve
+It's a free program, a spin-off of [atondo](https://atondo.app), made after dinner to help out:
+it's not an official product and has nothing to do with Bluetti. No data leaves your computer.
+It comes **without warranty**: use it at your own risk.
 
-- Un PC con **Windows 10 o 11** e il **Bluetooth** (quasi tutti i portatili e i mini PC ce
-  l'hanno; altrimenti va bene una chiavetta Bluetooth USB).
-- Il PC **vicino alla power station**: qualche metro, come per l'app sul telefono.
-- **L'app Bluetti chiusa** sul telefono: la power station accetta un solo collegamento
-  Bluetooth alla volta.
+## What you need
 
-## Come si usa
+- A PC with **Windows 10 or 11** and **Bluetooth** (almost every laptop and mini PC has it;
+  otherwise a USB Bluetooth dongle works).
+- The PC **close to the power station**: a few meters, like the phone app.
+- **The Bluetti app closed** on your phone: the power station accepts one Bluetooth connection
+  at a time.
 
-1. Nella colonna a destra, in **Releases**, apri l'ultima versione e scarica
+## How to use it
+
+1. In the right-hand column, under **Releases**, open the latest version and download
    **atondo-bluetti.exe**.
-2. Aprilo con un doppio clic.
-   - Windows mostra **"Windows ha protetto il PC"**: il programma non ha una firma digitale
-     a pagamento. Premi **Ulteriori informazioni** e poi **Esegui comunque**.
-   - Windows chiede se consentire l'accesso alla rete: scegli **Reti private** e consenti,
-     se vuoi vederlo anche dal telefono.
-3. Si apre una finestra nera con gli indirizzi, e il browser con la pagina delle tue Bluetti.
-   Dopo qualche secondo compaiono le power station vicine.
+2. Double-click it.
+   - Windows shows **"Windows protected your PC"**: the program has no paid digital signature.
+     Click **More info**, then **Run anyway**.
+   - Windows asks whether to allow network access: choose **Private networks** and allow it,
+     if you want to see it from your phone as well.
+3. A black window opens with the addresses, and your browser opens the page with your Bluetti.
+   After a few seconds the power stations nearby show up.
 
-**Dal telefono**: con il telefono sul Wi-Fi di casa apri l'indirizzo scritto in fondo alla
-pagina, per esempio `http://NOME-DEL-PC:8765`.
+**From your phone**: with the phone on your home Wi-Fi, open the address shown at the bottom
+of the page, for example `http://PC-NAME:8765`.
 
-**Per fermarlo** chiudi la finestra nera. Per farlo partire con il computer, metti un
-collegamento all'exe nella cartella Esecuzione automatica (Win+R, scrivi `shell:startup`).
+**To stop it** close the black window. To start it with the computer, put a shortcut to the
+exe in the Startup folder (Win+R, type `shell:startup`).
 
-**Per aggiornarlo** scarica la versione nuova e sostituisci il file.
+**To see it away from home** without opening ports on your router: install
+[Tailscale](https://tailscale.com/download) (free) on the PC and on your phone and sign in with
+the same account. Then, from anywhere, open `http://PC-NAME:8765` on your phone with Tailscale
+on. The program stays closed to the internet: only your own devices can reach it.
 
-## Modelli
+**To update it** download the new version and replace the file.
 
-Quelli riconosciuti dalla libreria [bluetti-bt-lib](https://github.com/Patrick762/bluetti-bt-lib)
-(AC2A, AC50B, AC60, AC70, AC180, AC200, AC300, AC500, EB3A, EL10, Elite 30 e 100 V2, EP500,
-EP600, EP760, EP800, PR30 e PR100 V2…), la AP300 e la presa S1.
+## Models
 
-Sulla scheda, **tutti i valori** apre l'elenco completo di quello che la power station
-comunica via Bluetooth (con i nomi originali), per chi cerca un dato in più.
+The ones supported by the [bluetti-bt-lib](https://github.com/Patrick762/bluetti-bt-lib) library
+(AC2A, AC50B, AC60, AC70, AC180, AC200, AC300, AC500, EB3A, EL10, Elite 30 and 100 V2, EP500,
+EP600, EP760, EP800, PR30 and PR100 V2…), the AP300 and the S1 plug.
 
-Se nessuna Bluetti compare, guarda in alto a destra: **"Bluetooth: N dispositivi nell'aria"**.
-Se è zero, il Bluetooth del computer non funziona (o è spento); se sono tanti ma la Bluetti non
-c'è, è spenta, lontana o collegata a un altro (l'app sul telefono, o un altro programma).
+On each card, **all values** opens the full list of what the power station sends over
+Bluetooth (with the original names), for anyone looking for one more figure.
 
-Se il tuo modello compare come **"non ancora riconosciuto"**, o i valori non tornano, premi
-**Copia dati per lo sviluppatore** (o **copia dati** sulla scheda) e incolla il testo nel
-messaggio: serve per aggiungerlo.
+If no Bluetti shows up, look at the top right: **"Bluetooth: N devices around"**. If it's zero,
+the computer's Bluetooth isn't working (or is off); if there are many but not your Bluetti, it's
+off, too far, or connected to something else (the phone app, or another program).
 
-## Licenze
+If your model shows as **"not recognised yet"**, or the values look wrong, click **Copy data
+for the developer** (or **copy data** on the card) and paste the text in your message: it's
+what I need to add it.
 
-atondo-bluetti è gratuito. Dentro l'exe ci sono queste librerie, ognuna con la sua licenza:
+## Licenses
+
+atondo-bluetti is free. The exe contains these libraries, each under its own license:
 [bluetti-bt-lib](https://github.com/Patrick762/bluetti-bt-lib) (MIT, © Patrick762),
 [bleak](https://github.com/hbldh/bleak) (MIT),
 [bleak-retry-connector](https://github.com/Bluetooth-Devices/bleak-retry-connector) (MIT),
 [cryptography](https://github.com/pyca/cryptography) (Apache 2.0 / BSD),
 [pyasn1](https://github.com/pyasn1/pyasn1) (BSD), [crcmod](https://pypi.org/project/crcmod/) (MIT),
-[simpleeval](https://github.com/danthedeckie/simpleeval) (MIT), Python (PSF) e
-[PyInstaller](https://pyinstaller.org) (GPL con eccezione per i programmi costruiti).
+[simpleeval](https://github.com/danthedeckie/simpleeval) (MIT), Python (PSF) and
+[PyInstaller](https://pyinstaller.org) (GPL with an exception for built programs).

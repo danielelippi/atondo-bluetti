@@ -31,4 +31,4 @@ jobs:
         run: >
           gh release create "v${{ inputs.version }}" atondo/dist/atondo-bluetti.exe
           --repo ${{ github.repository }} --title "atondo-bluetti ${{ inputs.version }}"
-          --notes "Scarica atondo-bluetti.exe e aprilo con un doppio clic. Le istruzioni sono nella pagina principale del progetto."
+          --notes "Download atondo-bluetti.exe and double-click it. Instructions: see the project page. — Scarica atondo-bluetti.exe e aprilo con un doppio clic. Istruzioni: pagina del progetto."
