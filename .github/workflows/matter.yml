@@ -1,0 +1,65 @@
+# Compila mat e matd (controller Matter in Rust, github.com/nogu3/mat, licenza MIT) per le
+# antenne di atondo e pubblica i programmi come versione "matter-<versione di mat>", insieme ai
+# certificati dei produttori Matter (PAA, da project-chip/connectedhomeip). Il driver Matter
+# dell'antenna (antenna/drivers/matter.py) scarica questi file e ne controlla l'impronta.
+# Si lancia a mano: Actions -> matter -> Run workflow (versione vuota = l'ultima di crates.io).
+name: matter
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Versione di mat (crate matterctl), es. 1.40.0; vuoto = l'ultima"
+        required: false
+permissions:
+  contents: write
+jobs:
+  build:
+    strategy:
+      matrix:
+        include:
+          - runner: ubuntu-24.04-arm
+            arch: aarch64
+          - runner: ubuntu-24.04
+            arch: x86_64
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - name: Compila (senza Bluetooth)
+        run: |
+          V="${{ inputs.version }}"
+          cargo install --locked --root out matterctl ${V:+--version "$V"}
+          cargo install --locked --root out matd
+          mkdir dist
+          cp out/bin/mat "dist/mat-${{ matrix.arch }}"
+          cp out/bin/matd "dist/matd-${{ matrix.arch }}"
+          strip dist/*
+          dist/mat-${{ matrix.arch }} --version | awk '{print $2}' > dist/version-${{ matrix.arch }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matter-${{ matrix.arch }}
+          path: dist/*
+  publish:
+    needs: build
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Certificati dei produttori Matter (PAA)
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse https://github.com/project-chip/connectedhomeip chip
+          git -C chip sparse-checkout set credentials/production/paa-root-certs
+          tar -czf dist/paa-trust-store.tar.gz -C chip/credentials/production/paa-root-certs .
+      - name: Pubblica la versione
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          V=$(cat version-aarch64)
+          test "$V" = "$(cat version-x86_64)"
+          rm version-*
+          sha256sum * > SHA256SUMS
+          cat SHA256SUMS
+          gh release create "matter-$V" * --repo ${{ github.repository }} --latest=false \
+            --title "matter $V (for atondo antennas)" \
+            --notes "mat and matd $V (https://github.com/nogu3/mat, MIT) built for atondo antennas, plus Matter PAA root certificates (project-chip/connectedhomeip). Not part of atondo-bluetti."
