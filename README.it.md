@@ -27,14 +27,16 @@ Nessun dato esce dal tuo computer. È **senza garanzia**: lo usi a tuo rischio.
      a pagamento. Premi **Ulteriori informazioni** e poi **Esegui comunque**.
    - Windows chiede se consentire l'accesso alla rete: scegli **Reti private** e consenti,
      se vuoi vederlo anche dal telefono.
-3. Si apre una finestra nera con gli indirizzi, e il browser con la pagina delle tue Bluetti.
-   Dopo qualche secondo compaiono le power station vicine.
+3. Si apre il browser con la pagina, e vicino all'orologio compare l'icona di atondo (verde se
+   tutto risponde, arancione se qualcosa no). Accendi **Associa nuovi dispositivi Bluetooth**:
+   le Bluetti vicine compaiono con un interruttore; accendilo su quelle che sono tue.
 
 **Dal telefono**: con il telefono sul Wi-Fi di casa apri l'indirizzo scritto in fondo alla
 pagina, per esempio `http://NOME-DEL-PC:8765`.
 
-**Per fermarlo** chiudi la finestra nera. Per farlo partire con il computer, metti un
-collegamento all'exe nella cartella Esecuzione automatica (Win+R, scrivi `shell:startup`).
+**Icona vicino all'orologio**: clic per aprire la pagina; tasto destro per **Avvia con
+Windows** (parte da solo all'accesso, senza aprire la pagina), **Apri registro** ed **Esci**
+(per fermarlo).
 
 **Per vederla fuori casa** senza aprire porte sul router: installa
 [Tailscale](https://tailscale.com/download) (gratuito) sul PC e sul telefono ed entra con lo

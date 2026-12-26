@@ -27,14 +27,16 @@ It comes **without warranty**: use it at your own risk.
      Click **More info**, then **Run anyway**.
    - Windows asks whether to allow network access: choose **Private networks** and allow it,
      if you want to see it from your phone as well.
-3. A black window opens with the addresses, and your browser opens the page with your Bluetti.
-   After a few seconds the power stations nearby show up.
+3. Your browser opens the page, and the atondo icon shows up next to the clock (green when
+   everything answers, orange when something doesn't). Switch on **Pair new Bluetooth devices**:
+   the Bluetti units nearby show up with a switch; turn it on for the ones that are yours.
 
 **From your phone**: with the phone on your home Wi-Fi, open the address shown at the bottom
 of the page, for example `http://PC-NAME:8765`.
 
-**To stop it** close the black window. To start it with the computer, put a shortcut to the
-exe in the Startup folder (Win+R, type `shell:startup`).
+**Icon next to the clock**: click to open the page; right-click for **Start with Windows**
+(starts by itself when you sign in, without opening the page), **Open log** and **Quit** (to
+stop it).
 
 **To see it away from home** without opening ports on your router: install
 [Tailscale](https://tailscale.com/download) (free) on the PC and on your phone and sign in with
