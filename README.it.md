@@ -1,4 +1,4 @@
-# atondo-bluetti
+# atondo One
 
 [English](README.md) · **Italiano**
 
@@ -21,7 +21,7 @@ Nessun dato esce dal tuo computer. È **senza garanzia**: lo usi a tuo rischio.
 ## Come si usa
 
 1. Nella colonna a destra, in **Releases**, apri l'ultima versione e scarica
-   **atondo-bluetti.exe**.
+   **atondo-one.exe**.
 2. Aprilo con un doppio clic.
    - Windows mostra **"Windows ha protetto il PC"**: il programma non ha una firma digitale
      a pagamento. Premi **Ulteriori informazioni** e poi **Esegui comunque**.
@@ -64,7 +64,7 @@ messaggio: serve per aggiungerlo.
 
 ## Licenze
 
-atondo-bluetti è gratuito. Dentro l'exe ci sono queste librerie, ognuna con la sua licenza:
+atondo One è gratuito. Dentro l'exe ci sono queste librerie, ognuna con la sua licenza:
 [bluetti-bt-lib](https://github.com/Patrick762/bluetti-bt-lib) (MIT, © Patrick762),
 [bleak](https://github.com/hbldh/bleak) (MIT),
 [bleak-retry-connector](https://github.com/Bluetooth-Devices/bleak-retry-connector) (MIT),

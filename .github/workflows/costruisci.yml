@@ -1,4 +1,4 @@
-# Costruisce atondo-bluetti.exe dal codice di atondo (ramo stable) e lo pubblica come versione.
+# Costruisce atondo-one.exe dal codice di atondo (ramo stable) e lo pubblica come versione.
 # Si lancia a mano: Actions -> costruisci -> Run workflow, con il numero di versione.
 name: costruisci
 on:
@@ -29,6 +29,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: >
-          gh release create "v${{ inputs.version }}" atondo/dist/atondo-bluetti.exe
-          --repo ${{ github.repository }} --title "atondo-bluetti ${{ inputs.version }}"
-          --notes "Download atondo-bluetti.exe and double-click it. Instructions: see the project page. — Scarica atondo-bluetti.exe e aprilo con un doppio clic. Istruzioni: pagina del progetto."
+          gh release create "v${{ inputs.version }}" atondo/dist/atondo-one.exe
+          --repo ${{ github.repository }} --title "atondo One ${{ inputs.version }}"
+          --notes "Download atondo-one.exe and double-click it. Instructions: see the project page. — Scarica atondo-one.exe e aprilo con un doppio clic. Istruzioni: pagina del progetto."
