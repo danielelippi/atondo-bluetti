@@ -20,47 +20,49 @@ It comes **without warranty**: use it at your own risk.
 
 ## How to use it
 
-1. In the right-hand column, under **Releases**, open the latest version and download
+1. In the right column, under **Releases**, open the latest version and download
    **atondo-one.exe**.
 2. Double-click it.
-   - Windows shows **"Windows protected your PC"**: the program has no paid digital signature.
-     Click **More info**, then **Run anyway**.
-   - Windows asks whether to allow network access: choose **Private networks** and allow it,
-     if you want to see it from your phone as well.
-3. Your browser opens the page, and the atondo icon shows up next to the clock (green when
-   everything answers, orange when something doesn't). Switch on **Pair new Bluetooth devices**:
-   the Bluetti units nearby show up with a switch; turn it on for the ones that are yours.
+   - Windows shows **"Windows protected your PC"**: the program has no paid digital
+     signature. Click **More info** and then **Run anyway**.
+   - Windows asks whether to allow network access: choose **Private networks** and allow,
+     if you also want to see it from your phone.
+3. The browser opens the **panel** (`http://localhost:8091`) and the atondo icon appears next
+   to the clock (green if everything answers, orange if something doesn't).
+4. In the panel press the antenna's **⚙** and start the **Bluetooth** search: nearby Bluettis
+   appear; pair the ones that are yours.
 
-**From your phone**: with the phone on your home Wi-Fi, open the address shown at the bottom
-of the page, for example `http://PC-NAME:8765`.
+**The dashboard** (tiles to tap, handy on a tablet) is at `http://localhost:8090`.
 
-**Icon next to the clock**: click to open the page; right-click for **Start with Windows**
-(starts by itself when you sign in, without opening the page), **Open log** and **Quit** (to
-stop it).
+**From your phone**: with the phone on the home Wi-Fi open `http://PC-NAME:8091` (panel) or
+`:8090` (dashboard).
 
-**To see it away from home** without opening ports on your router: install
-[Tailscale](https://tailscale.com/download) (free) on the PC and on your phone and sign in with
-the same account. Then, from anywhere, open `http://PC-NAME:8765` on your phone with Tailscale
-on. The program stays closed to the internet: only your own devices can reach it.
+**Icon next to the clock**: click to open the panel; right-click for **Open dashboard**,
+**Open log**, **Start with Windows** (starts by itself at sign-in, without opening the page)
+and **Quit** (to stop it).
+
+**To see it away from home** without opening ports on the router: install
+[Tailscale](https://tailscale.com/download) (free) on the PC and on the phone and sign in with
+the same account. Then, from anywhere, open `http://PC-NAME:8091` on your phone with Tailscale
+active. The program stays closed to the internet: only your devices reach it.
 
 **To update it** download the new version and replace the file.
 
 ## Models
 
-The ones supported by the [bluetti-bt-lib](https://github.com/Patrick762/bluetti-bt-lib) library
+Those recognized by the [bluetti-bt-lib](https://github.com/Patrick762/bluetti-bt-lib) library
 (AC2A, AC50B, AC60, AC70, AC180, AC200, AC300, AC500, EB3A, EL10, Elite 30 and 100 V2, EP500,
 EP600, EP760, EP800, PR30 and PR100 V2…), the AP300 and the S1 plug.
 
-On each card, **all values** opens the full list of what the power station sends over
-Bluetooth (with the original names), for anyone looking for one more figure.
+On a power station's card, the small corner at the bottom right opens **all the values** it
+sends over Bluetooth.
 
-If no Bluetti shows up, look at the top right: **"Bluetooth: N devices around"**. If it's zero,
-the computer's Bluetooth isn't working (or is off); if there are many but not your Bluetti, it's
-off, too far, or connected to something else (the phone app, or another program).
+If no Bluetti appears: it is off, far away or connected to something else (the phone app, or
+another program), or the computer's Bluetooth is off.
 
-If your model shows as **"not recognised yet"**, or the values look wrong, click **Copy data
-for the developer** (or **copy data** on the card) and paste the text in your message: it's
-what I need to add it.
+If you have a Bluetti the program doesn't recognize, or the values look wrong: in the panel open
+the antenna's **⚙**, then **Log**, press **Copy** and paste the text in your message: it is
+needed to add it.
 
 ## Licenses
 

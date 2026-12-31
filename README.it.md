@@ -27,20 +27,23 @@ Nessun dato esce dal tuo computer. È **senza garanzia**: lo usi a tuo rischio.
      a pagamento. Premi **Ulteriori informazioni** e poi **Esegui comunque**.
    - Windows chiede se consentire l'accesso alla rete: scegli **Reti private** e consenti,
      se vuoi vederlo anche dal telefono.
-3. Si apre il browser con la pagina, e vicino all'orologio compare l'icona di atondo (verde se
-   tutto risponde, arancione se qualcosa no). Accendi **Associa nuovi dispositivi Bluetooth**:
-   le Bluetti vicine compaiono con un interruttore; accendilo su quelle che sono tue.
+3. Si apre il browser con il **pannello** (`http://localhost:8091`) e vicino all'orologio
+   compare l'icona di atondo (verde se tutto risponde, arancione se qualcosa no).
+4. Nel pannello premi la **⚙** dell'antenna e avvia la ricerca **Bluetooth**: le Bluetti vicine
+   compaiono; associa quelle che sono tue.
 
-**Dal telefono**: con il telefono sul Wi-Fi di casa apri l'indirizzo scritto in fondo alla
-pagina, per esempio `http://NOME-DEL-PC:8765`.
+**La dashboard** (riquadri da toccare, comoda sul tablet) è su `http://localhost:8090`.
 
-**Icona vicino all'orologio**: clic per aprire la pagina; tasto destro per **Avvia con
-Windows** (parte da solo all'accesso, senza aprire la pagina), **Apri registro** ed **Esci**
-(per fermarlo).
+**Dal telefono**: con il telefono sul Wi-Fi di casa apri `http://NOME-DEL-PC:8091` (pannello)
+o `:8090` (dashboard).
+
+**Icona vicino all'orologio**: clic per aprire il pannello; tasto destro per **Apri
+dashboard**, **Apri registro**, **Avvia con Windows** (parte da solo all'accesso, senza aprire la
+pagina) ed **Esci** (per fermarlo).
 
 **Per vederla fuori casa** senza aprire porte sul router: installa
 [Tailscale](https://tailscale.com/download) (gratuito) sul PC e sul telefono ed entra con lo
-stesso account. Poi, da qualunque posto, apri sul telefono `http://NOME-DEL-PC:8765` con
+stesso account. Poi, da qualunque posto, apri sul telefono `http://NOME-DEL-PC:8091` con
 Tailscale attivo. Il programma resta chiuso a internet: ci arrivano solo i tuoi dispositivi.
 
 **Per aggiornarlo** scarica la versione nuova e sostituisci il file.
@@ -51,16 +54,15 @@ Quelli riconosciuti dalla libreria [bluetti-bt-lib](https://github.com/Patrick76
 (AC2A, AC50B, AC60, AC70, AC180, AC200, AC300, AC500, EB3A, EL10, Elite 30 e 100 V2, EP500,
 EP600, EP760, EP800, PR30 e PR100 V2…), la AP300 e la presa S1.
 
-Sulla scheda, **tutti i valori** apre l'elenco completo di quello che la power station
-comunica via Bluetooth (con i nomi originali), per chi cerca un dato in più.
+Sulla scheda di una power station, l'angolino in basso a destra apre **tutti i valori** che
+comunica via Bluetooth.
 
-Se nessuna Bluetti compare, guarda in alto a destra: **"Bluetooth: N dispositivi nell'aria"**.
-Se è zero, il Bluetooth del computer non funziona (o è spento); se sono tanti ma la Bluetti non
-c'è, è spenta, lontana o collegata a un altro (l'app sul telefono, o un altro programma).
+Se nessuna Bluetti compare: è spenta, lontana o collegata a un altro (l'app sul telefono, o un
+altro programma), oppure il Bluetooth del computer è spento.
 
-Se il tuo modello compare come **"non ancora riconosciuto"**, o i valori non tornano, premi
-**Copia dati per lo sviluppatore** (o **copia dati** sulla scheda) e incolla il testo nel
-messaggio: serve per aggiungerlo.
+Se hai una Bluetti che il programma non riconosce, o i valori non tornano: nel pannello apri la
+**⚙** dell'antenna, poi **Registro**, premi **Copia** e incolla il testo nel messaggio: serve per
+aggiungerla.
 
 ## Licenze
 
